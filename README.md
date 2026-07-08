@@ -2,6 +2,11 @@
 
 Static resume and portfolio website for Thattaphol Srikeatkeawmanee.
 
+## Live Site
+
+Published with GitHub Pages:
+https://thatphol.github.io/Thatthaphol-Resume/
+
 ## Files
 
 - `index.html` - website content
@@ -9,16 +14,16 @@ Static resume and portfolio website for Thattaphol Srikeatkeawmanee.
 - `assets/resume-thattaphol-srikeatkeawmanee.pdf` - downloadable resume
 - `assets/portfolio-thattaphol.pdf` - downloadable portfolio
 
-## Publish With GitHub Pages
+## GitHub Pages
 
-This is a plain static site. Deploy the project root with GitHub Pages.
+This is a plain static site deployed from the `main` branch and root folder.
 
-1. Push this repository to GitHub.
-2. Open repository Settings.
-3. Open Pages.
-4. Select the main branch and root folder.
-5. Save.
+If the site needs to be republished, open repository Settings > Pages and use:
+
+- Source: Deploy from a branch
+- Branch: `main`
+- Folder: `/ (root)`
 
 ## Next Task
 
-- Push this static Resume + Portfolio site to GitHub and enable GitHub Pages.
+- Keep resume, portfolio, and certificate links updated.
